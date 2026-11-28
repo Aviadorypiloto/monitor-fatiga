@@ -1,60 +1,5 @@
 {
- "generated": "2026-11-26T20:53:58+01:00",
- "publishedUntil": "2026-12-31",
- "source": "RosterBuster (sync eCrews)",
- "signature": "d8266d5dd1ecc4483a544e56c17031592846bfe3",
- "signatureFormat": "sha1 de ';'.join(f'{start}|{end}|{summary}|{\",\".join(tramos)}') por evento desde HOY-1; start/end = dateTime ISO con offset tal cual (p.ej. 2026-11-24T06:00:00+01:00); summary literal con emoji; tramos = líneas de la descripción con formato HHMMZ-HHMMZ ... sin espacio final (incluye tramos de tierra tipo LMTM/CUR); SBY sin tramos.",
  "days": {
-  "2026-11-24": {
-   "air": [
-    "Café al despertar y otro ≈30 min antes del TOD de SCQ-PMI (≈14:55L). Nada después de las 15:30.",
-    "Descanso controlado solo si lo permite el procedimiento de la compañía y lo acordáis con el CM: crucero SCQ-PMI, máx. 30–40 min, terminando ≥30 min antes del TOD."
-   ],
-   "ci": "06:00",
-   "co": "15:45",
-   "duty": "9h45",
-   "fdp": "9h25",
-   "ground": [
-    "Cama a las 21:00 el día 23 (adelántala desde el 22).",
-    "Tras el vuelo: siesta de 20 min antes de las 17:00. Cama a las 20:30: mañana firmas a las 05:55."
-   ],
-   "l": "y",
-   "max": "12h00",
-   "peaks": [
-    "04:30–06:30: despertar en WOCL.",
-    "13:35–15:25: último sector SCQ-PMI."
-   ],
-   "sec": [
-    [
-     "PMI-SVQ",
-     "VY3980",
-     "06:45",
-     "08:20"
-    ],
-    [
-     "SVQ-PMI",
-     "VY3981",
-     "08:55",
-     "10:30"
-    ],
-    [
-     "PMI-SCQ",
-     "VY3972",
-     "11:05",
-     "13:00"
-    ],
-    [
-     "SCQ-PMI",
-     "VY3973",
-     "13:35",
-     "15:25"
-    ]
-   ],
-   "t": "fly",
-   "title": "PMI SVQ PMI SCQ PMI",
-   "why": "Firma a las 06:00 con 4 sectores y 9h45 de actividad. Primero de cuatro despertares tempranos seguidos (24 al 27) y víspera de un día rojo.",
-   "z": "0500Z–1445Z"
-  },
   "2026-11-25": {
    "air": [
     "Café al despertar y otro ≈30 min antes del TOD de ZAZ-PMI (≈12:50L). Nada después de las 14:00.",
@@ -1100,5 +1045,10 @@
    "why": "Segundo madrugón seguido (30 a las 06:00, hoy 06:20) con 4 sectores y 8h55 de actividad.",
    "z": "0520Z–1415Z"
   }
- }
+ },
+ "generated": "2026-11-28T20:55:00+01:00",
+ "publishedUntil": "2026-12-31",
+ "signature": "648afd4169f09b27823b141dcc3449cd9e1066f6",
+ "signatureFormat": "sha1 de ';'.join(f'{start}|{end}|{summary}|{\",\".join(tramos)}') por evento desde HOY-1; start/end = dateTime ISO con offset tal cual (p.ej. 2026-11-24T06:00:00+01:00); summary literal con emoji; tramos = líneas de la descripción con formato HHMMZ-HHMMZ ... sin espacio final (incluye tramos de tierra tipo LMTM/CUR); SBY sin tramos.",
+ "source": "RosterBuster (sync eCrews)"
 }
