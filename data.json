@@ -1,137 +1,10 @@
 {
+ "generated": "2026-12-01T20:40:00+01:00",
+ "publishedUntil": "2026-12-31",
+ "source": "RosterBuster (sync eCrews)",
+ "signature": "5666f96d771343fa8c67ee53c288b8fd6267a556",
+ "signatureFormat": "sha1 de ';'.join(f'{start}|{end}|{summary}|{\",\".join(tramos)}') por evento desde HOY-1; start/end = dateTime ISO con offset tal cual (p.ej. 2026-11-24T06:00:00+01:00); summary literal con emoji; tramos = líneas de la descripción con formato HHMMZ-HHMMZ ... sin espacio final (incluye tramos de tierra tipo LMTM/CUR); SBY sin tramos.",
  "days": {
-  "2026-11-25": {
-   "air": [
-    "Café al despertar y otro ≈30 min antes del TOD de ZAZ-PMI (≈12:50L). Nada después de las 14:00.",
-    "Descanso controlado solo si lo permite el procedimiento de la compañía y lo acordáis con el CM: crucero PMI-ZAZ, máx. 30–40 min, terminando ≥30 min antes del TOD.",
-    "Luz alta en cabina y fatiga como amenaza principal en el briefing TEM."
-   ],
-   "ci": "05:55",
-   "co": "13:40",
-   "duty": "7h45",
-   "fdp": "7h25",
-   "ground": [
-    "Cama a las 20:30 el día 24, oscuridad total.",
-    "Tras el vuelo: siesta de 90 min antes de las 16:00.",
-    "Cena antes de las 19:30 y cama a las 20:00: mañana imaginaria desde las 04:35."
-   ],
-   "l": "r",
-   "max": "11h45",
-   "peaks": [
-    "04:25–06:30: despertar e inercia del sueño en PMI-BCN.",
-    "12:15–13:20: último sector ZAZ-PMI.",
-    "13:40–14:15: conducción a casa."
-   ],
-   "sec": [
-    [
-     "PMI-BCN",
-     "VY3915",
-     "06:40",
-     "07:35"
-    ],
-    [
-     "BCN-PMI",
-     "VY3914",
-     "08:20",
-     "09:10"
-    ],
-    [
-     "PMI-ZAZ",
-     "VY3994",
-     "10:35",
-     "11:40"
-    ],
-    [
-     "ZAZ-PMI",
-     "VY3995",
-     "12:15",
-     "13:20"
-    ]
-   ],
-   "t": "fly",
-   "title": "PMI BCN PMI ZAZ PMI",
-   "why": "Early start (firma 05:55) con 4 sectores tras el madrugón del 24. Despertar hacia las 04:25, en plena WOCL, y mañana imaginaria desde las 04:35.",
-   "z": "0455Z–1240Z"
-  },
-  "2026-11-26": {
-   "air": [
-    "Si te activan: café al firmar y otro ≈30 min antes del TOD del último sector. Nada después de las 14:00.",
-    "Descanso controlado solo si lo permite el procedimiento de la compañía y lo acordáis con el CM: en el crucero más largo, máx. 30–40 min, terminando ≥30 min antes del TOD.",
-    "Comunica tu nivel de fatiga en el briefing TEM."
-   ],
-   "ground": [
-    "Cama a las 20:00 el día 25.",
-    "Si no te activan temprano: siesta de 90 min antes de las 11:00, con el teléfono a mano.",
-    "Cama a las 20:30: mañana firmas a las 06:20."
-   ],
-   "l": "r",
-   "peaks": [
-    "04:05–06:00: despertar en WOCL.",
-    "Si te activan: los sectores de media mañana a media tarde, con más de 9 h despierto.",
-    "Conducción tras una activación."
-   ],
-   "sby": [
-    "04:35",
-    "16:35"
-   ],
-   "t": "sby",
-   "title": "Imaginaria (SBY)",
-   "why": "Tercer despertar de madrugada seguido (24 a las 06:00, 25 a las 05:55 y hoy imaginaria desde las 04:35). Si te activan, volarías con deuda de sueño alta; mañana vuelves a firmar a las 06:20.",
-   "z": "0335Z–1535Z"
-  },
-  "2026-11-27": {
-   "air": [
-    "Café al despertar y otro ≈30 min antes del TOD de BCN-PMI (≈13:15L). Nada después de las 14:00.",
-    "Descanso controlado solo si lo permite el procedimiento de la compañía y lo acordáis con el CM: crucero PMI-BIO, máx. 30–40 min, terminando ≥30 min antes del TOD.",
-    "Luz alta en cabina y fatiga como amenaza principal en el briefing TEM."
-   ],
-   "ci": "06:20",
-   "co": "14:00",
-   "duty": "7h40",
-   "fdp": "7h20",
-   "ground": [
-    "Cama a las 20:30 el día 26, oscuridad total.",
-    "Tras el vuelo: siesta de 90 min antes de las 16:00. Días 28 y 29 libres: duerme sin despertador.",
-    "Si notas microsueños al volante, para y duerme 15 min."
-   ],
-   "l": "r",
-   "max": "12h00",
-   "peaks": [
-    "04:50–06:30: despertar e inercia del sueño en PMI-BIO.",
-    "12:50–13:40: último sector BCN-PMI y aproximación a Palma.",
-    "14:00–14:30: conducción a casa."
-   ],
-   "sec": [
-    [
-     "PMI-BIO",
-     "VY3890",
-     "07:05",
-     "08:30"
-    ],
-    [
-     "BIO-PMI",
-     "VY3891",
-     "09:05",
-     "10:25"
-    ],
-    [
-     "PMI-BCN",
-     "VY3925",
-     "11:10",
-     "12:05"
-    ],
-    [
-     "BCN-PMI",
-     "VY3924",
-     "12:50",
-     "13:40"
-    ]
-   ],
-   "t": "fly",
-   "title": "PMI BIO PMI BCN PMI",
-   "why": "Cuarto despertar de madrugada seguido (24, 25, 26 y 27) y cuarto día de actividad consecutivo, con 4 sectores. Es el día de mayor deuda de sueño del bloque.",
-   "z": "0520Z–1300Z"
-  },
   "2026-11-30": {
    "air": [
     "Café al despertar y otro ≈14:00, 30 min antes del TOD de XRY-PMI. Nada después de las 14:15.",
@@ -1045,10 +918,5 @@
    "why": "Segundo madrugón seguido (30 a las 06:00, hoy 06:20) con 4 sectores y 8h55 de actividad.",
    "z": "0520Z–1415Z"
   }
- },
- "generated": "2026-11-28T20:55:00+01:00",
- "publishedUntil": "2026-12-31",
- "signature": "648afd4169f09b27823b141dcc3449cd9e1066f6",
- "signatureFormat": "sha1 de ';'.join(f'{start}|{end}|{summary}|{\",\".join(tramos)}') por evento desde HOY-1; start/end = dateTime ISO con offset tal cual (p.ej. 2026-11-24T06:00:00+01:00); summary literal con emoji; tramos = líneas de la descripción con formato HHMMZ-HHMMZ ... sin espacio final (incluye tramos de tierra tipo LMTM/CUR); SBY sin tramos.",
- "source": "RosterBuster (sync eCrews)"
+ }
 }
