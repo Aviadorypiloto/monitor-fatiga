@@ -1,9 +1,4 @@
 {
- "generated": "2026-12-01T20:40:00+01:00",
- "publishedUntil": "2026-12-31",
- "source": "RosterBuster (sync eCrews)",
- "signature": "5666f96d771343fa8c67ee53c288b8fd6267a556",
- "signatureFormat": "sha1 de ';'.join(f'{start}|{end}|{summary}|{\",\".join(tramos)}') por evento desde HOY-1; start/end = dateTime ISO con offset tal cual (p.ej. 2026-11-24T06:00:00+01:00); summary literal con emoji; tramos = líneas de la descripción con formato HHMMZ-HHMMZ ... sin espacio final (incluye tramos de tierra tipo LMTM/CUR); SBY sin tramos.",
  "days": {
   "2026-11-30": {
    "air": [
@@ -116,9 +111,9 @@
     "Luz alta en cabina y fatiga como amenaza principal en el briefing TEM."
    ],
    "ci": "06:35",
-   "co": "13:50",
-   "duty": "7h15",
-   "fdp": "6h55",
+   "co": "13:49",
+   "duty": "7h14",
+   "fdp": "6h54",
    "ground": [
     "Cama a las 21:00 el día 1.",
     "Tras el vuelo: siesta de 90 min antes de las 16:30.",
@@ -127,40 +122,40 @@
    "l": "r",
    "max": "12h00",
    "peaks": [
-    "05:05–08:15: inercia del sueño en PMI-VLC.",
-    "12:25–13:30: último sector ZAZ-PMI.",
-    "13:50–14:30: conducción a casa."
+    "05:05–08:01: inercia del sueño en PMI-VLC.",
+    "12:24–13:29: último sector ZAZ-PMI.",
+    "13:49–14:30: conducción a casa."
    ],
    "sec": [
     [
      "PMI-VLC",
      "VY3984",
-     "07:20",
-     "08:15"
+     "07:16",
+     "08:01"
     ],
     [
      "VLC-PMI",
      "VY3985",
-     "08:50",
-     "09:45"
+     "08:44",
+     "09:31"
     ],
     [
      "PMI-ZAZ",
      "VY3994",
-     "10:45",
-     "11:50"
+     "10:32",
+     "11:37"
     ],
     [
      "ZAZ-PMI",
      "VY3995",
-     "12:25",
-     "13:30"
+     "12:24",
+     "13:29"
     ]
    ],
    "t": "fly",
    "title": "PMI VLC PMI ZAZ PMI",
    "why": "Tercer despertar de madrugada seguido (30 a las 06:30, 1 a las 05:45 y hoy 06:35), con 4 sectores. La deuda de sueño se acumula y mañana vuelves a firmar a las 06:00.",
-   "z": "0535Z–1250Z"
+   "z": "0535Z–1249Z"
   },
   "2026-12-03": {
    "air": [
@@ -918,5 +913,10 @@
    "why": "Segundo madrugón seguido (30 a las 06:00, hoy 06:20) con 4 sectores y 8h55 de actividad.",
    "z": "0520Z–1415Z"
   }
- }
+ },
+ "generated": "2026-12-02T20:54:04+01:00",
+ "publishedUntil": "2026-12-31",
+ "signature": "d340343c5a0c582c19fde960994437f0cb215e9c",
+ "signatureFormat": "sha1 de ';'.join(f'{start}|{end}|{summary}|{\",\".join(tramos)}') por evento desde HOY-1; start/end = dateTime ISO con offset tal cual (p.ej. 2026-11-24T06:00:00+01:00); summary literal con emoji; tramos = líneas de la descripción con formato HHMMZ-HHMMZ ... sin espacio final (incluye tramos de tierra tipo LMTM/CUR); SBY sin tramos.",
+ "source": "RosterBuster (sync eCrews)"
 }
