@@ -914,9 +914,9 @@
    "z": "0520Z–1415Z"
   }
  },
- "generated": "2026-12-02T20:54:04+01:00",
+ "generated": "2026-12-03T20:53:22+01:00",
  "publishedUntil": "2026-12-31",
- "signature": "d340343c5a0c582c19fde960994437f0cb215e9c",
+ "signature": "7633e409e154001433445183268663f9dbc09679",
  "signatureFormat": "sha1 de ';'.join(f'{start}|{end}|{summary}|{\",\".join(tramos)}') por evento desde HOY-1; start/end = dateTime ISO con offset tal cual (p.ej. 2026-11-24T06:00:00+01:00); summary literal con emoji; tramos = líneas de la descripción con formato HHMMZ-HHMMZ ... sin espacio final (incluye tramos de tierra tipo LMTM/CUR); SBY sin tramos.",
  "source": "RosterBuster (sync eCrews)"
 }
