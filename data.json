@@ -1,63 +1,5 @@
 {
- "generated": "2026-12-05T20:53:28+01:00",
- "publishedUntil": "2026-12-31",
- "source": "RosterBuster (sync eCrews)",
- "signature": "975599254a6538bc82c4470f63dfc3566cb0b399",
- "signatureFormat": "sha1 de ';'.join(f'{start}|{end}|{summary}|{\",\".join(tramos)}') por evento desde HOY-1; start/end = dateTime ISO con offset tal cual (p.ej. 2026-11-24T06:00:00+01:00); summary literal con emoji; tramos = líneas de la descripción con formato HHMMZ-HHMMZ ... sin espacio final (incluye tramos de tierra tipo LMTM/CUR); SBY sin tramos.",
  "days": {
-  "2026-12-02": {
-   "air": [
-    "Café al despertar y otro ≈12:35, 30 min antes del TOD de ZAZ-PMI. Nada después de las 14:00.",
-    "Descanso controlado solo si lo permite el procedimiento de la compañía y lo acordáis con el CM: crucero PMI-ZAZ o ZAZ-PMI, máx. 30–40 min, terminando ≥30 min antes del TOD.",
-    "Luz alta en cabina y fatiga como amenaza principal en el briefing TEM."
-   ],
-   "ci": "06:35",
-   "co": "13:49",
-   "duty": "7h14",
-   "fdp": "6h54",
-   "ground": [
-    "Cama a las 21:00 el día 1.",
-    "Tras el vuelo: siesta de 90 min antes de las 16:30.",
-    "Cama a las 20:30: mañana firmas a las 06:00."
-   ],
-   "l": "r",
-   "max": "12h00",
-   "peaks": [
-    "05:05–08:01: inercia del sueño en PMI-VLC.",
-    "12:24–13:29: último sector ZAZ-PMI.",
-    "13:49–14:30: conducción a casa."
-   ],
-   "sec": [
-    [
-     "PMI-VLC",
-     "VY3984",
-     "07:16",
-     "08:01"
-    ],
-    [
-     "VLC-PMI",
-     "VY3985",
-     "08:44",
-     "09:31"
-    ],
-    [
-     "PMI-ZAZ",
-     "VY3994",
-     "10:32",
-     "11:37"
-    ],
-    [
-     "ZAZ-PMI",
-     "VY3995",
-     "12:24",
-     "13:29"
-    ]
-   ],
-   "t": "fly",
-   "title": "PMI VLC PMI ZAZ PMI",
-   "why": "Tercer despertar de madrugada seguido (30 a las 06:30, 1 a las 05:45 y hoy 06:35), con 4 sectores. La deuda de sueño se acumula y mañana vuelves a firmar a las 06:00.",
-   "z": "0535Z–1249Z"
-  },
   "2026-12-03": {
    "air": [
     "Café al despertar y otro ≈13:30, 30 min antes del TOD de GRX-PMI. Nada después de las 14:00.",
@@ -814,5 +756,10 @@
    "why": "Segundo madrugón seguido (30 a las 06:00, hoy 06:20) con 4 sectores y 8h55 de actividad.",
    "z": "0520Z–1415Z"
   }
- }
+ },
+ "generated": "2026-12-06T20:52:45+01:00",
+ "publishedUntil": "2026-12-31",
+ "signature": "27ac1cbe51be3ae8bc46d0b5703c782afe74b76d",
+ "signatureFormat": "sha1 de ';'.join(f'{start}|{end}|{summary}|{\",\".join(tramos)}') por evento desde HOY-1; start/end = dateTime ISO con offset tal cual (p.ej. 2026-11-24T06:00:00+01:00); summary literal con emoji; tramos = líneas de la descripción con formato HHMMZ-HHMMZ ... sin espacio final (incluye tramos de tierra tipo LMTM/CUR); SBY sin tramos.",
+ "source": "RosterBuster (sync eCrews)"
 }
