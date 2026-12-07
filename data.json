@@ -1,58 +1,10 @@
 {
+ "generated": "2026-12-07T20:55:00+01:00",
+ "publishedUntil": "2026-12-31",
+ "source": "RosterBuster (sync eCrews)",
+ "signature": "c8ca412ccf726cb220782cfbb43b5dca1e04407b",
+ "signatureFormat": "sha1 de ';'.join(f'{start}|{end}|{summary}|{\",\".join(tramos)}') por evento desde HOY-1; start/end = dateTime ISO con offset tal cual (p.ej. 2026-11-24T06:00:00+01:00); summary literal con emoji; tramos = líneas de la descripción con formato HHMMZ-HHMMZ ... sin espacio final (incluye tramos de tierra tipo LMTM/CUR); SBY sin tramos.",
  "days": {
-  "2026-12-03": {
-   "air": [
-    "Café al despertar y otro ≈13:30, 30 min antes del TOD de GRX-PMI. Nada después de las 14:00.",
-    "Descanso controlado solo si lo permite el procedimiento de la compañía y lo acordáis con el CM: crucero PMI-SVQ o SVQ-PMI, máx. 30–40 min, terminando ≥30 min antes del TOD.",
-    "Luz alta en cabina y fatiga como amenaza principal en el briefing TEM."
-   ],
-   "ci": "06:00",
-   "co": "14:45",
-   "duty": "8h45",
-   "fdp": "8h25",
-   "ground": [
-    "Cama a las 20:30 el día 2.",
-    "Tras el vuelo: siesta de 90 min, terminando antes de las 17:00.",
-    "Cama a las 20:15: mañana firmas a las 05:50."
-   ],
-   "l": "r",
-   "max": "12h00",
-   "peaks": [
-    "04:30–08:20: despertar en WOCL e inercia en PMI-SVQ.",
-    "13:10–14:25: último sector GRX-PMI.",
-    "14:45–15:20: conducción a casa."
-   ],
-   "sec": [
-    [
-     "PMI-SVQ",
-     "VY3980",
-     "06:45",
-     "08:20"
-    ],
-    [
-     "SVQ-PMI",
-     "VY3981",
-     "08:55",
-     "10:30"
-    ],
-    [
-     "PMI-GRX",
-     "VY3960",
-     "11:10",
-     "12:35"
-    ],
-    [
-     "GRX-PMI",
-     "VY3961",
-     "13:10",
-     "14:25"
-    ]
-   ],
-   "t": "fly",
-   "title": "PMI SVQ PMI GRX PMI",
-   "why": "Cuarto despertar de madrugada seguido (desde el 30) y cuarto día seguido de actividad, con 4 sectores y 8h45. Mañana early start a las 05:50.",
-   "z": "0500Z–1345Z"
-  },
   "2026-12-04": {
    "air": [
     "Café al despertar y otro ≈12:20, 30 min antes del TOD de ZAZ-PMI. Nada después de las 14:00.",
@@ -108,13 +60,13 @@
   },
   "2026-12-07": {
    "air": [
-    "Café al despertar y otro ≈13:30, 30 min antes del TOD de GRX-PMI. Nada después de las 14:30.",
+    "Café al despertar y otro ≈13:15, 30 min antes del TOD de GRX-PMI. Nada después de las 14:30.",
     "Fatiga en el briefing TEM."
    ],
    "ci": "05:40",
-   "co": "14:45",
-   "duty": "9h05",
-   "fdp": "8h45",
+   "co": "14:33",
+   "duty": "8h53",
+   "fdp": "8h33",
    "ground": [
     "Cama a las 20:00 el día 6.",
     "Tras el vuelo: siesta de 20 o 90 min, antes de las 17:00.",
@@ -123,39 +75,39 @@
    "l": "y",
    "max": "11h30",
    "peaks": [
-    "04:10–08:00: despertar en WOCL e inercia en PMI-SVQ.",
-    "13:10–14:25: último sector GRX-PMI."
+    "04:10–07:45: despertar en WOCL e inercia en PMI-SVQ.",
+    "12:55–14:15: último sector GRX-PMI."
    ],
    "sec": [
     [
      "PMI-SVQ",
      "VY3980",
-     "06:25",
-     "08:00"
+     "06:14",
+     "07:43"
     ],
     [
      "SVQ-PMI",
      "VY3981",
-     "08:40",
-     "10:15"
+     "08:25",
+     "09:52"
     ],
     [
      "PMI-GRX",
      "VY3960",
-     "11:10",
-     "12:35"
+     "10:59",
+     "12:09"
     ],
     [
      "GRX-PMI",
      "VY3961",
-     "13:10",
-     "14:25"
+     "12:55",
+     "14:13"
     ]
    ],
    "t": "fly",
    "title": "PMI SVQ PMI GRX PMI",
-   "why": "Early start (firma 05:40) con 4 sectores y 9h05 de actividad, tras dos días libres. Abre una racha de cuatro madrugones seguidos (7 al 10).",
-   "z": "0440Z–1345Z"
+   "why": "Early start (firma 05:40) con 4 sectores y 8h53 de actividad, tras dos días libres. Abre una racha de cuatro madrugones seguidos (7 al 10).",
+   "z": "0440Z–1333Z"
   },
   "2026-12-08": {
    "air": [
@@ -756,10 +708,5 @@
    "why": "Segundo madrugón seguido (30 a las 06:00, hoy 06:20) con 4 sectores y 8h55 de actividad.",
    "z": "0520Z–1415Z"
   }
- },
- "generated": "2026-12-06T20:52:45+01:00",
- "publishedUntil": "2026-12-31",
- "signature": "27ac1cbe51be3ae8bc46d0b5703c782afe74b76d",
- "signatureFormat": "sha1 de ';'.join(f'{start}|{end}|{summary}|{\",\".join(tramos)}') por evento desde HOY-1; start/end = dateTime ISO con offset tal cual (p.ej. 2026-11-24T06:00:00+01:00); summary literal con emoji; tramos = líneas de la descripción con formato HHMMZ-HHMMZ ... sin espacio final (incluye tramos de tierra tipo LMTM/CUR); SBY sin tramos.",
- "source": "RosterBuster (sync eCrews)"
+ }
 }
