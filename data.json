@@ -1,63 +1,9 @@
 {
- "generated": "2026-12-07T20:55:00+01:00",
+ "generated": "2026-12-08T20:55:00+01:00",
  "publishedUntil": "2026-12-31",
  "source": "RosterBuster (sync eCrews)",
- "signature": "c8ca412ccf726cb220782cfbb43b5dca1e04407b",
- "signatureFormat": "sha1 de ';'.join(f'{start}|{end}|{summary}|{\",\".join(tramos)}') por evento desde HOY-1; start/end = dateTime ISO con offset tal cual (p.ej. 2026-11-24T06:00:00+01:00); summary literal con emoji; tramos = líneas de la descripción con formato HHMMZ-HHMMZ ... sin espacio final (incluye tramos de tierra tipo LMTM/CUR); SBY sin tramos.",
+ "signature": "a7d76a9bb36583595e18d28e146d9609146c9c75",
  "days": {
-  "2026-12-04": {
-   "air": [
-    "Café al despertar y otro ≈12:20, 30 min antes del TOD de ZAZ-PMI. Nada después de las 14:00.",
-    "Descanso controlado solo si lo permite el procedimiento de la compañía y lo acordáis con el CM: crucero PMI-ZAZ o ZAZ-PMI, máx. 30–40 min, terminando ≥30 min antes del TOD.",
-    "Luz alta en cabina y fatiga como amenaza principal en el briefing TEM."
-   ],
-   "ci": "05:50",
-   "co": "13:31",
-   "duty": "7h41",
-   "fdp": "7h21",
-   "ground": [
-    "Cama a las 20:15 el día 3.",
-    "Tras el vuelo: siesta de 20 min antes de conducir si notas somnolencia, y de 90 min en casa antes de las 16:00.",
-    "Días 5 y 6: duerme sin despertador. El 6, cama a las 20:00: el 7 firmas a las 05:40."
-   ],
-   "l": "r",
-   "max": "11h45",
-   "peaks": [
-    "04:20–07:20: despertar en WOCL en PMI-BCN.",
-    "12:06–13:11: último sector ZAZ-PMI.",
-    "13:31–14:10: conducción a casa, riesgo alto de microsueño."
-   ],
-   "sec": [
-    [
-     "PMI-BCN",
-     "VY3915",
-     "06:28",
-     "07:19"
-    ],
-    [
-     "BCN-PMI",
-     "VY3914",
-     "08:10",
-     "09:05"
-    ],
-    [
-     "PMI-ZAZ",
-     "VY3994",
-     "10:22",
-     "11:23"
-    ],
-    [
-     "ZAZ-PMI",
-     "VY3995",
-     "12:06",
-     "13:11"
-    ]
-   ],
-   "t": "fly",
-   "title": "PMI BCN PMI ZAZ PMI",
-   "why": "Quinto despertar de madrugada seguido y quinto día seguido de actividad (30 nov al 4 dic). Early start (05:50) con 4 sectores: es el pico de deuda de sueño de esa semana. Después, libres el 5 y el 6.",
-   "z": "0450Z–1231Z"
-  },
   "2026-12-07": {
    "air": [
     "Café al despertar y otro ≈13:15, 30 min antes del TOD de GRX-PMI. Nada después de las 14:30.",
@@ -116,9 +62,9 @@
     "Luz alta en cabina y fatiga como amenaza principal en el briefing TEM."
    ],
    "ci": "05:55",
-   "co": "14:45",
-   "duty": "8h50",
-   "fdp": "8h30",
+   "co": "14:35",
+   "duty": "8h40",
+   "fdp": "8h20",
    "ground": [
     "Cama a las 20:30 el día 7.",
     "Tras el vuelo: siesta de 90 min, terminando antes de las 17:00.",
@@ -127,40 +73,40 @@
    "l": "r",
    "max": "11h45",
    "peaks": [
-    "04:25–08:10: despertar en WOCL e inercia en PMI-SDR.",
-    "13:10–14:25: último sector GRX-PMI.",
-    "14:45–15:20: conducción a casa."
+    "04:25–07:56: despertar en WOCL e inercia en PMI-SDR.",
+    "13:04–14:15: último sector GRX-PMI.",
+    "14:35–15:10: conducción a casa."
    ],
    "sec": [
     [
      "PMI-SDR",
      "VY3978",
-     "06:40",
-     "08:10"
+     "06:34",
+     "07:56"
     ],
     [
      "SDR-PMI",
      "VY3979",
-     "08:45",
-     "10:10"
+     "08:34",
+     "09:51"
     ],
     [
      "PMI-GRX",
      "VY3960",
-     "11:10",
-     "12:35"
+     "11:06",
+     "12:20"
     ],
     [
      "GRX-PMI",
      "VY3961",
-     "13:10",
-     "14:25"
+     "13:04",
+     "14:15"
     ]
    ],
    "t": "fly",
    "title": "PMI SDR PMI GRX PMI",
-   "why": "Early start (05:55) con 4 sectores tras el madrugón del 7 (firma 05:40). Segundo despertar seguido en WOCL y 8h50 de actividad.",
-   "z": "0455Z–1345Z"
+   "why": "Early start (05:55) con 4 sectores tras el madrugón del 7 (firma 05:40). Segundo despertar seguido en WOCL y 8h40 de actividad.",
+   "z": "0455Z–1335Z"
   },
   "2026-12-09": {
    "air": [
