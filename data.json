@@ -1,8 +1,4 @@
 {
- "generated": "2026-12-08T20:55:00+01:00",
- "publishedUntil": "2026-12-31",
- "source": "RosterBuster (sync eCrews)",
- "signature": "a7d76a9bb36583595e18d28e146d9609146c9c75",
  "days": {
   "2026-12-07": {
    "air": [
@@ -110,14 +106,14 @@
   },
   "2026-12-09": {
    "air": [
-    "Café al despertar y otro ≈14:00, 30 min antes del TOD de XRY-PMI. Nada después de las 14:30.",
+    "Café al despertar y otro ≈14:10, 30 min antes del TOD de XRY-PMI. Nada después de las 14:30.",
     "Descanso controlado solo si lo permite el procedimiento de la compañía y lo acordáis con el CM: crucero PMI-XRY o XRY-PMI, máx. 30–40 min, terminando ≥30 min antes del TOD.",
     "Luz alta en cabina y fatiga como amenaza principal en el briefing TEM."
    ],
    "ci": "06:00",
-   "co": "15:15",
-   "duty": "9h15",
-   "fdp": "8h55",
+   "co": "15:23",
+   "duty": "9h23",
+   "fdp": "9h03",
    "ground": [
     "Cama a las 20:30 el día 8.",
     "Tras el vuelo: siesta de 20 min antes de las 17:00 (no más larga, para no retrasar la noche).",
@@ -126,40 +122,40 @@
    "l": "r",
    "max": "12h00",
    "peaks": [
-    "04:30–08:15: despertar en WOCL e inercia en PMI-AGP.",
-    "13:20–14:55: último sector XRY-PMI.",
-    "15:15–15:50: conducción a casa."
+    "04:30–08:13: despertar en WOCL e inercia en PMI-AGP.",
+    "13:20–15:03: último sector XRY-PMI, aterrizaje con más de 10 h despierto.",
+    "15:23–16:00: conducción a casa."
    ],
    "sec": [
     [
      "PMI-AGP",
      "VY3880",
      "06:45",
-     "08:15"
+     "08:13"
     ],
     [
      "AGP-PMI",
      "VY3881",
      "08:55",
-     "10:25"
+     "10:29"
     ],
     [
      "PMI-XRY",
      "VY3990",
      "11:05",
-     "12:45"
+     "12:32"
     ],
     [
      "XRY-PMI",
      "VY3991",
      "13:20",
-     "14:55"
+     "15:03"
     ]
    ],
    "t": "fly",
    "title": "PMI AGP PMI XRY PMI",
-   "why": "Tercer despertar de madrugada seguido (7 a las 05:40, 8 a las 05:55 y hoy 06:00), con 4 sectores y 9h15 de actividad. Mañana firmas a las 05:55.",
-   "z": "0500Z–1415Z"
+   "why": "Tercer despertar de madrugada seguido (7 a las 05:40, 8 a las 05:55 y hoy 06:00), con 4 sectores y 9h23 de actividad. Mañana firmas a las 05:55.",
+   "z": "0500Z–1423Z"
   },
   "2026-12-10": {
    "air": [
@@ -654,5 +650,9 @@
    "why": "Segundo madrugón seguido (30 a las 06:00, hoy 06:20) con 4 sectores y 8h55 de actividad.",
    "z": "0520Z–1415Z"
   }
- }
+ },
+ "generated": "2026-12-09T20:55:00+01:00",
+ "publishedUntil": "2026-12-31",
+ "signature": "4f7d8fe63d3db2b29227559460e277fa9496fe3c",
+ "source": "RosterBuster (sync eCrews)"
 }
