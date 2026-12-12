@@ -1,56 +1,9 @@
 {
+ "generated": "2026-12-11T20:53:56+01:00",
+ "publishedUntil": "2026-12-31",
+ "source": "RosterBuster (sync eCrews)",
+ "signature": "eb456bfb12d97a3dcd0820a2751a6b928eaa02c2",
  "days": {
-  "2026-12-07": {
-   "air": [
-    "Café al despertar y otro ≈13:15, 30 min antes del TOD de GRX-PMI. Nada después de las 14:30.",
-    "Fatiga en el briefing TEM."
-   ],
-   "ci": "05:40",
-   "co": "14:33",
-   "duty": "8h53",
-   "fdp": "8h33",
-   "ground": [
-    "Cama a las 20:00 el día 6.",
-    "Tras el vuelo: siesta de 20 o 90 min, antes de las 17:00.",
-    "Cama a las 20:30: mañana firmas a las 05:55."
-   ],
-   "l": "y",
-   "max": "11h30",
-   "peaks": [
-    "04:10–07:45: despertar en WOCL e inercia en PMI-SVQ.",
-    "12:55–14:15: último sector GRX-PMI."
-   ],
-   "sec": [
-    [
-     "PMI-SVQ",
-     "VY3980",
-     "06:14",
-     "07:43"
-    ],
-    [
-     "SVQ-PMI",
-     "VY3981",
-     "08:25",
-     "09:52"
-    ],
-    [
-     "PMI-GRX",
-     "VY3960",
-     "10:59",
-     "12:09"
-    ],
-    [
-     "GRX-PMI",
-     "VY3961",
-     "12:55",
-     "14:13"
-    ]
-   ],
-   "t": "fly",
-   "title": "PMI SVQ PMI GRX PMI",
-   "why": "Early start (firma 05:40) con 4 sectores y 8h53 de actividad, tras dos días libres. Abre una racha de cuatro madrugones seguidos (7 al 10).",
-   "z": "0440Z–1333Z"
-  },
   "2026-12-08": {
    "air": [
     "Café al despertar y otro ≈13:30, 30 min antes del TOD de GRX-PMI. Nada después de las 14:30.",
@@ -650,9 +603,5 @@
    "why": "Segundo madrugón seguido (30 a las 06:00, hoy 06:20) con 4 sectores y 8h55 de actividad.",
    "z": "0520Z–1415Z"
   }
- },
- "generated": "2026-12-10T20:55:00+01:00",
- "publishedUntil": "2026-12-31",
- "signature": "cb1e2b13df51f86696511fd68dd6c2afdd8d0a62",
- "source": "RosterBuster (sync eCrews)"
+ }
 }
