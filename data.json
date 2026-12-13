@@ -1,62 +1,9 @@
 {
- "generated": "2026-12-11T20:53:56+01:00",
+ "generated": "2026-12-12T20:55:00+01:00",
  "publishedUntil": "2026-12-31",
  "source": "RosterBuster (sync eCrews)",
- "signature": "eb456bfb12d97a3dcd0820a2751a6b928eaa02c2",
+ "signature": "961056c2c67c7d9bdcb217efb4e12d819d27d7db",
  "days": {
-  "2026-12-08": {
-   "air": [
-    "Café al despertar y otro ≈13:30, 30 min antes del TOD de GRX-PMI. Nada después de las 14:30.",
-    "Descanso controlado solo si lo permite el procedimiento de la compañía y lo acordáis con el CM: crucero PMI-SDR o SDR-PMI, máx. 30–40 min, terminando ≥30 min antes del TOD.",
-    "Luz alta en cabina y fatiga como amenaza principal en el briefing TEM."
-   ],
-   "ci": "05:55",
-   "co": "14:35",
-   "duty": "8h40",
-   "fdp": "8h20",
-   "ground": [
-    "Cama a las 20:30 el día 7.",
-    "Tras el vuelo: siesta de 90 min, terminando antes de las 17:00.",
-    "Cama a las 20:30: mañana firmas a las 06:00."
-   ],
-   "l": "r",
-   "max": "11h45",
-   "peaks": [
-    "04:25–07:56: despertar en WOCL e inercia en PMI-SDR.",
-    "13:04–14:15: último sector GRX-PMI.",
-    "14:35–15:10: conducción a casa."
-   ],
-   "sec": [
-    [
-     "PMI-SDR",
-     "VY3978",
-     "06:34",
-     "07:56"
-    ],
-    [
-     "SDR-PMI",
-     "VY3979",
-     "08:34",
-     "09:51"
-    ],
-    [
-     "PMI-GRX",
-     "VY3960",
-     "11:06",
-     "12:20"
-    ],
-    [
-     "GRX-PMI",
-     "VY3961",
-     "13:04",
-     "14:15"
-    ]
-   ],
-   "t": "fly",
-   "title": "PMI SDR PMI GRX PMI",
-   "why": "Early start (05:55) con 4 sectores tras el madrugón del 7 (firma 05:40). Segundo despertar seguido en WOCL y 8h40 de actividad.",
-   "z": "0455Z–1335Z"
-  },
   "2026-12-09": {
    "air": [
     "Café al despertar y otro ≈14:10, 30 min antes del TOD de XRY-PMI. Nada después de las 14:30.",
