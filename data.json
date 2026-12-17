@@ -1,54 +1,9 @@
 {
+ "generated": "2026-12-16T20:53:13+01:00",
+ "publishedUntil": "2026-12-31",
+ "source": "RosterBuster (sync eCrews)",
+ "signature": "9c7886137bee520b1345f76b965edf51a33574b7",
  "days": {
-  "2026-12-11": {
-   "air": [
-    "Café al firmar y otro ≈16:00, 30 min antes del TOD de BCN-PMI. Nada después de las 17:00.",
-    "Fatiga en el briefing TEM."
-   ],
-   "ci": "10:25",
-   "co": "17:15",
-   "duty": "6h50",
-   "fdp": "6h30",
-   "ground": [
-    "Duerme sin despertador hasta las 08:30.",
-    "Días 12 y 13 libres. El 13, cama a las 21:00: el 14 firmas a las 06:30."
-   ],
-   "l": "y",
-   "max": "12h00",
-   "peaks": [
-    "14:30–16:55: bajón de la tarde en los dos últimos sectores PMI-BCN-PMI."
-   ],
-   "sec": [
-    [
-     "PMI-BCN",
-     "VY3925",
-     "11:10",
-     "12:05"
-    ],
-    [
-     "BCN-PMI",
-     "VY3924",
-     "12:50",
-     "13:40"
-    ],
-    [
-     "PMI-BCN",
-     "VY3933",
-     "14:30",
-     "15:20"
-    ],
-    [
-     "BCN-PMI",
-     "VY3932",
-     "16:05",
-     "16:55"
-    ]
-   ],
-   "t": "fly",
-   "title": "PMI BCN PMI BCN PMI",
-   "why": "Quinto día seguido de actividad (7 al 11), tras cuatro madrugones. La firma a las 10:25 permite dormir más, pero arrastras deuda de sueño y son 4 sectores.",
-   "z": "0925Z–1615Z"
-  },
   "2026-12-14": {
    "air": [
     "Café al despertar. Segunda dosis, si hace falta, antes de la sesión LMTM (≈11:00). Nada después de las 14:00."
@@ -112,14 +67,14 @@
   },
   "2026-12-16": {
    "air": [
-    "Café al despertar y otro ≈13:25, 30 min antes del TOD de BIO-PMI. Nada después de las 14:00.",
+    "Café al despertar y otro ≈13:20, 30 min antes del TOD de BIO-PMI. Nada después de las 14:00.",
     "Descanso controlado solo si lo permite el procedimiento de la compañía y lo acordáis con el CM: crucero PMI-BIO o BIO-PMI, máx. 30–40 min, terminando ≥30 min antes del TOD.",
     "Luz alta en cabina y fatiga como amenaza principal en el briefing TEM."
    ],
    "ci": "06:35",
-   "co": "14:40",
-   "duty": "8h05",
-   "fdp": "7h45",
+   "co": "14:34",
+   "duty": "7h59",
+   "fdp": "7h39",
    "ground": [
     "Cama a las 21:00 el día 15.",
     "Tras el vuelo: siesta de 90 min antes de las 16:30.",
@@ -128,40 +83,40 @@
    "l": "r",
    "max": "12h00",
    "peaks": [
-    "05:05–08:15: inercia del sueño en PMI-VLC.",
-    "13:00–14:20: último sector BIO-PMI.",
-    "14:40–15:15: conducción a casa."
+    "05:05–07:58: inercia del sueño en PMI-VLC.",
+    "13:00–14:14: último sector BIO-PMI.",
+    "14:34–15:10: conducción a casa."
    ],
    "sec": [
     [
      "PMI-VLC",
      "VY3984",
-     "07:20",
-     "08:15"
+     "07:03",
+     "07:58"
     ],
     [
      "VLC-PMI",
      "VY3985",
-     "08:50",
-     "09:45"
+     "08:32",
+     "09:27"
     ],
     [
      "PMI-BIO",
      "VY3890",
-     "11:00",
-     "12:25"
+     "10:44",
+     "12:15"
     ],
     [
      "BIO-PMI",
      "VY3891",
      "13:00",
-     "14:20"
+     "14:14"
     ]
    ],
    "t": "fly",
    "title": "PMI VLC PMI BIO PMI",
    "why": "Tercer despertar de madrugada seguido (14 a las 06:30, 15 imaginaria desde las 04:25 y hoy 06:35), con 4 sectores. Mañana imaginaria desde las 04:35.",
-   "z": "0535Z–1340Z"
+   "z": "0535Z–1334Z"
   },
   "2026-12-17": {
    "air": [
@@ -469,9 +424,5 @@
    "why": "Segundo madrugón seguido (30 a las 06:00, hoy 06:20) con 4 sectores y 8h55 de actividad.",
    "z": "0520Z–1415Z"
   }
- },
- "generated": "2026-12-14T20:55:00+01:00",
- "publishedUntil": "2026-12-31",
- "signature": "cac4a79eb05371414364a7bff0c265ad8869e07e",
- "source": "RosterBuster (sync eCrews)"
+ }
 }
