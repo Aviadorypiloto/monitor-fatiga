@@ -1,62 +1,9 @@
 {
- "generated": "2026-12-19T20:52:56+01:00",
+ "generated": "2026-12-20T20:53:04+01:00",
  "publishedUntil": "2027-01-30",
  "source": "RosterBuster (sync eCrews)",
- "signature": "e3636808e9bd3e844f085decec07a645eb0137f5",
+ "signature": "5ac5e2392b78d6be7ff400bb86f2d297c54e5bb0",
  "days": {
-  "2026-12-16": {
-   "air": [
-    "Café al despertar y otro ≈13:20, 30 min antes del TOD de BIO-PMI. Nada después de las 14:00.",
-    "Descanso controlado solo si lo permite el procedimiento de la compañía y lo acordáis con el CM: crucero PMI-BIO o BIO-PMI, máx. 30–40 min, terminando ≥30 min antes del TOD.",
-    "Luz alta en cabina y fatiga como amenaza principal en el briefing TEM."
-   ],
-   "ci": "06:35",
-   "co": "14:34",
-   "duty": "7h59",
-   "fdp": "7h39",
-   "ground": [
-    "Cama a las 21:00 el día 15.",
-    "Tras el vuelo: siesta de 90 min antes de las 16:30.",
-    "Cama a las 20:00: mañana imaginaria desde las 04:35."
-   ],
-   "l": "r",
-   "max": "12h00",
-   "peaks": [
-    "05:05–07:58: inercia del sueño en PMI-VLC.",
-    "13:00–14:14: último sector BIO-PMI.",
-    "14:34–15:10: conducción a casa."
-   ],
-   "sec": [
-    [
-     "PMI-VLC",
-     "VY3984",
-     "07:03",
-     "07:58"
-    ],
-    [
-     "VLC-PMI",
-     "VY3985",
-     "08:32",
-     "09:27"
-    ],
-    [
-     "PMI-BIO",
-     "VY3890",
-     "10:44",
-     "12:15"
-    ],
-    [
-     "BIO-PMI",
-     "VY3891",
-     "13:00",
-     "14:14"
-    ]
-   ],
-   "t": "fly",
-   "title": "PMI VLC PMI BIO PMI",
-   "why": "Tercer despertar de madrugada seguido (14 a las 06:30, 15 imaginaria desde las 04:25 y hoy 06:35), con 4 sectores. Mañana imaginaria desde las 04:35.",
-   "z": "0535Z–1334Z"
-  },
   "2026-12-17": {
    "air": [
     "Si te activan: café al firmar y otro ≈30 min antes del TOD del último sector. Nada después de las 14:30.",
