@@ -1,59 +1,9 @@
 {
- "generated": "2026-12-25T20:53:11+01:00",
+ "generated": "2026-12-27T20:55:00+01:00",
  "publishedUntil": "2027-01-30",
  "source": "RosterBuster (sync eCrews)",
- "signature": "37c3d82f6a51c912571765e2fcc0fe3b32d817b9",
+ "signature": "726dedbb20266fe954bc813859e7c935bd3d97fe",
  "days": {
-  "2026-12-23": {
-   "air": [
-    "Café al firmar y otro ≈17:15, al inicio de SCQ-PMI; ninguno después de las 17:30.",
-    "Fatiga en el briefing TEM."
-   ],
-   "ci": "10:15",
-   "co": "19:35",
-   "duty": "9h20",
-   "fdp": "9h00",
-   "ground": [
-    "Duerme sin despertador hasta las 08:30.",
-    "Cama antes de las 23:30."
-   ],
-   "l": "y",
-   "max": "12h00",
-   "peaks": [
-    "14:00–16:00: bajón de la tarde en PMI-SCQ.",
-    "17:30–19:15: último sector SCQ-PMI."
-   ],
-   "sec": [
-    [
-     "PMI-BIO",
-     "VY3890",
-     "11:00",
-     "12:25"
-    ],
-    [
-     "BIO-PMI",
-     "VY3891",
-     "13:00",
-     "14:20"
-    ],
-    [
-     "PMI-SCQ",
-     "VY3976",
-     "14:55",
-     "16:50"
-    ],
-    [
-     "SCQ-PMI",
-     "VY3977",
-     "17:30",
-     "19:15"
-    ]
-   ],
-   "t": "fly",
-   "title": "PMI BIO PMI SCQ PMI",
-   "why": "Firma a las 10:15 tras tres días libres, pero con 4 sectores y 9h20 de actividad. El último sector SCQ-PMI cae al final de la tarde.",
-   "z": "0915Z–1835Z"
-  },
   "2026-12-27": {
    "air": [
     "Si te activan: café al firmar y otro ≈30 min antes del TOD del último sector. Nada después de las 14:30."
