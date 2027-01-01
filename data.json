@@ -1,32 +1,9 @@
 {
- "generated": "2026-12-30T20:52:59+01:00",
+ "generated": "2027-01-01T20:53:00+01:00",
  "publishedUntil": "2027-01-30",
  "source": "RosterBuster (sync eCrews)",
- "signature": "ca623acf0d359db4c3ba61cad7d8ec46bbbe7c31",
+ "signature": "9f943be59b3f236de8207579dbd6317cda1038ad",
  "days": {
-  "2026-12-27": {
-   "air": [
-    "Si te activan: café al firmar y otro ≈30 min antes del TOD del último sector. Nada después de las 14:30."
-   ],
-   "ground": [
-    "Cama a las 20:00 el día 26.",
-    "Si no te activan temprano: siesta de 90 min antes de las 11:00, con el teléfono a mano.",
-    "Días 28 y 29 libres. El 29, cama a las 20:30: el 30 firmas a las 06:00."
-   ],
-   "l": "y",
-   "peaks": [
-    "03:55–06:00: despertar en WOCL.",
-    "Si te activan: sectores de media mañana a media tarde."
-   ],
-   "sby": [
-    "04:25",
-    "16:25"
-   ],
-   "t": "sby",
-   "title": "Imaginaria (SBY)",
-   "why": "Imaginaria desde las 04:25, en plena WOCL, tras tres días libres (24 al 26). Despertar hacia las 03:55.",
-   "z": "0325Z–1525Z"
-  },
   "2026-12-30": {
    "air": [
     "Café al despertar y otro ≈13:30, 30 min antes del TOD de GRX-PMI. Nada después de las 15:00.",
